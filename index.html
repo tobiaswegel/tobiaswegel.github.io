@@ -13,7 +13,7 @@
       try { preference = localStorage.getItem('theme'); } catch (_) {}
       const dark = preference === 'dark' || (preference !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches);
       document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-      document.querySelector('meta[name="theme-color"]').content = dark ? '#17212d' : '#ffffff';
+      document.querySelector('meta[name="theme-color"]').content = dark ? '#141414' : '#ffffff';
     })();
   </script>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -27,7 +27,7 @@
   </script>
   <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
 </head>
-<body id="top">
+<body id="top" class="home">
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page">
     <div class="header-slot">
@@ -35,8 +35,8 @@
       <h1><a href="#top">Tobias Wegel</a></h1>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
-        <a href="#research">Publications</a>
-        <a href="#news">News</a>
+        <!-- <a href="#news">News</a> -->
+        <a href="#publications">Publications</a>
         <a href="blog.html" data-blog-only hidden>Blog</a>
         <a href="assets/CV-9-26.pdf" target="_blank" rel="noopener noreferrer">CV</a>
         <button type="button" class="theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode">
@@ -53,11 +53,11 @@
         <div class="about-layout">
           <div>
             <!-- Replace these paragraphs with your own biography. -->
-            <p>I am a third year PhD student in Computer Science at ETH Zürich under the supervision of <a href="https://sml.inf.ethz.ch/group/fannyy/">Fanny Yang</a>. 
+            <p>I am a third-year PhD student in Computer Science at ETH Zürich under the supervision of <a href="https://sml.inf.ethz.ch/group/fannyy/">Fanny Yang</a>. 
               I am part of the <a href="https://sml.inf.ethz.ch/">Statistical Machine Learning group</a>.</p>
             <!-- in the <a href="https://ml.ethz.ch/">Institute for Machine Learning</a> and associated researcher at the <a href="https://ai.ethz.ch/">ETH AI Center</a>--> 
-            <p>Most of my work focuses on developing statistical algorithms for selecting or combining machine learning models and establishing theoretical guarantees for their performance, particularly in <a href="#research" data-topic="aggregation">aggregation</a> and <a href="#research" data-topic="multi-objective">multi-objective learning</a>.</p>
-            <p>In 2024, I spent a semester at the <a href="https://simons.berkeley.edu/programs/modern-paradigms-generalization">Simons Institute for the Theory of Computing</a> at UC Berkeley, and before starting my PhD, I was a visiting researcher at the University of Oxford advised by <a href="https://www.stats.ox.ac.uk/~rebeschi/">Patrick Rebeschini</a>. I hold a Master's degree in Data Science from ETH Zürich and two Bachelor's degrees from the University of Göttingen in Pure Mathematics and in Mathematical Data Science. </p>
+            <p>My interests are in statistical learning theory (e.g., aggregation and multi-objective learning) and its applications, more recently for LLMs.</p>
+            <p>In 2024, I spent a semester at the <a href="https://simons.berkeley.edu/programs/modern-paradigms-generalization">Simons Institute for the Theory of Computing</a> at UC Berkeley. Previously, I was a visiting researcher at the University of Oxford advised by <a href="https://www.stats.ox.ac.uk/~rebeschi/">Patrick Rebeschini</a>. I hold a Master's degree in Data Science from ETH Zürich and two Bachelor's degrees from the University of Göttingen in Pure Mathematics and in Mathematical Data Science. </p>
             <!-- Add real contact links here, for example:
             <div class="contact-links" aria-label="Contact and profiles">
               <a href="mailto:you@example.com">Email</a>
@@ -78,14 +78,26 @@
               <a href="https://scholar.google.com/citations?user=9UTdhpMAAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Tobias Wegel on Google Scholar" title="Google Scholar">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 8 10-5 10 5-10 5-10-5Zm4 2v6c3 3 9 3 12 0v-6M22 8v8"/></svg>
               </a>
-              <span class="office">office: CAB G 17</span>
+              <span class="office">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+                Zürich, office: CAB G 17
+              </span>
             </figcaption>
           </figure>
         </div>
       </section>
 
-      <section id="research" aria-labelledby="research-heading">
-        <h2 id="research-heading" tabindex="-1">publications</h2>
+      <!-- News is temporarily disabled. List dated updates newest first.
+      <section id="news" aria-labelledby="news-heading">
+        <h2 id="news-heading">news</h2>
+        <ul class="news-list">
+          <li><span class="date">Sept. 2026</span><span>Our paper on <a href="https://arxiv.org/abs/2605.06521">time-sensitive anytime-valid testing</a> was accepted at NeurIPS 2026!</span></li>
+        </ul>
+      </section>
+      -->
+
+      <section id="publications" aria-labelledby="publications-heading">
+        <h2 id="publications-heading" tabindex="-1">publications</h2>
         <p class="section-note">Full list on <a href="https://scholar.google.com/citations?user=9UTdhpMAAAAJ&amp;sortby=pubdate">Google Scholar</a>. <sup>*</sup>equal contribution.</p>
         <div class="publication-filter" role="group" aria-label="Filter publications by topic; selected topics are combined">
           <button type="button" class="topic-chip" data-topic="aggregation" aria-pressed="false">Aggregation</button>
@@ -252,14 +264,6 @@
             </article>
           </li>
         </ol>
-      </section>
-
-      <section id="news" aria-labelledby="news-heading">
-        <h2 id="news-heading">news</h2>
-        <ul class="news-list">
-          <!-- Replace with your own dated updates, newest first. -->
-          <li><span class="date">Sept. 2026</span><span>Our paper on <a href="https://arxiv.org/abs/2605.06521">time-sensitive anytime-valid testing</a> was accepted at NeurIPS 2026!</span></li>
-        </ul>
       </section>
     </main>
 

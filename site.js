@@ -8,7 +8,7 @@ const header = document.querySelector('.header');
       const label = theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode';
       themeToggle.setAttribute('aria-label', label);
       themeToggle.title = label;
-      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#17212d' : '#ffffff';
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#141414' : '#ffffff';
     };
     applyTheme(document.documentElement.dataset.theme);
     themeToggle.addEventListener('click', () => {
@@ -57,7 +57,7 @@ const header = document.querySelector('.header');
     const topicChips = document.querySelectorAll('.topic-chip');
     const selectedTopics = new Set();
     const filterStatus = document.querySelector('.filter-status');
-    const researchHeading = document.getElementById('research-heading');
+    const publicationsHeading = document.getElementById('publications-heading');
     const filterPublications = () => {
       let count = 0;
       publications.forEach(paper => {
@@ -92,12 +92,11 @@ const header = document.querySelector('.header');
 
     document.querySelectorAll('a[data-topic]').forEach(link => {
       link.addEventListener('click', event => {
-        event.preventDefault();
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         selectedTopics.clear();
         selectedTopics.add(link.dataset.topic);
         filterPublications();
-        researchHeading.focus({ preventScroll: true });
-        document.getElementById('research').scrollIntoView();
+        publicationsHeading.focus({ preventScroll: true });
       });
     });
 
@@ -105,7 +104,7 @@ const header = document.querySelector('.header');
       selectedTopics.clear();
       filterPublications();
     });
-    document.querySelectorAll('nav a[href="#research"]').forEach(link => {
+    document.querySelectorAll('nav a[href="#publications"]').forEach(link => {
       link.addEventListener('click', () => {
         selectedTopics.clear();
         filterPublications();
