@@ -167,7 +167,7 @@
             <article>
               <h3><button class="paper-toggle" type="button" id="title-2606-07726" aria-expanded="false" aria-controls="abstract-2606-07726">Cutting LLM Evaluation Costs with SySRs: A Bandit Algorithm that Provably Exploits Model Similarity</button></h3>
               <p class="authors">Zifan Lyu<sup>*</sup>, Chahine Nejma<sup>*</sup>, <strong>Tobias Wegel</strong>, Fanny Yang, and Florian E. Dorner</p>
-              <p class="metadata">International Conference on Machine Learning (ICML) <span aria-hidden="true">·</span> 2026 <span aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2606.07726" target="_blank" rel="noopener noreferrer">arXiv</a> <span aria-hidden="true">·</span> <button type="button" class="copy-bibtex" data-citation="bibtex-2606-07726" aria-controls="bibtex-2606-07726" aria-expanded="false" aria-label="Copy and show BibTeX citation">BibTeX</button> <span aria-hidden="true">·</span> <a href="https://github.com/zifanlyu/llm-bandits-sysrs/tree/main" target="_blank" rel="noopener noreferrer">Code</a></p>
+              <p class="metadata">International Conference on Machine Learning (ICML) <span aria-hidden="true">·</span> 2026 <span aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2606.07726" target="_blank" rel="noopener noreferrer">arXiv</a> <span aria-hidden="true">·</span> <a href="https://proceedings.mlr.press/v306/lyu26h.html" target="_blank" rel="noopener noreferrer">Proceedings</a> <span aria-hidden="true">·</span> <button type="button" class="copy-bibtex" data-citation="bibtex-2606-07726" aria-controls="bibtex-2606-07726" aria-expanded="false" aria-label="Copy and show BibTeX citation">BibTeX</button> <span aria-hidden="true">·</span> <a href="https://github.com/zifanlyu/llm-bandits-sysrs/tree/main" target="_blank" rel="noopener noreferrer">Code</a></p>
               <!-- Add paper, code, or demo links here. -->
               <div class="paper-abstract" id="abstract-2606-07726" role="region" aria-labelledby="title-2606-07726" hidden>
                 <p>Large Language Models are typically benchmarked by evaluating every model on every test query. For practitioners seeking the best model to deploy, this is often wasteful: if a model clearly performs worse than others, there is no need to precisely estimate its performance. Best-arm identification algorithms can be naturally applied to drastically reduce costs by adaptively allocating evaluation budget. Further, language models often respond similarly to the same prompt-a property previous work has tried to leverage with mixed success. We propose Synchronized Successive Rejects (SySRs), augmenting the classical Successive Rejects algorithm with paired comparisons. Unlike prior attempts to leverage model similarity in best-model identification, our approach is hyperparameter-free and enjoys performance guarantees that improve with the degree of similarity between evaluated models. Empirically, our method outperforms all baselines in terms of average error rate across 15 standard benchmarks, and in terms of worst-case budget for reliably identifying the best model.</p>
@@ -176,7 +176,12 @@
   title = {Cutting {LLM} Evaluation Costs with {SySRs}: A Bandit Algorithm That Provably Exploits Model Similarity},
   author = {Lyu, Zifan and Nejma, Chahine and Wegel, Tobias and Yang, Fanny and Dorner, Florian E.},
   booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
-  year = {2026}
+  year = {2026},
+  series = {Proceedings of Machine Learning Research},
+  volume = {306},
+  pages = {83945--83983},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/lyu26h.html}
 }</textarea>
             </article>
           </li>
@@ -184,7 +189,7 @@
             <article>
               <h3><button class="paper-toggle" type="button" id="title-2605-30997" aria-expanded="false" aria-controls="abstract-2605-30997">Hedging on the Frontier: Learning New Tasks with Few Samples</button></h3>
               <p class="authors"><strong>Tobias Wegel</strong>, Federico Di Gennaro<sup>*</sup>, Geelon So<sup>*</sup>, and Fanny Yang</p>
-              <p class="metadata">International Conference on Machine Learning (ICML) <span aria-hidden="true">·</span> 2026 <span aria-hidden="true">·</span> <span class="presentation-badge">Spotlight</span> <span aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2605.30997" target="_blank" rel="noopener noreferrer">arXiv</a> <span aria-hidden="true">·</span> <button type="button" class="copy-bibtex" data-citation="bibtex-2605-30997" aria-controls="bibtex-2605-30997" aria-expanded="false" aria-label="Copy and show BibTeX citation">BibTeX</button> <span aria-hidden="true">·</span> <a href="https://github.com/FedericoDiGennaro/Hedging-on-the-Frontier" target="_blank" rel="noopener noreferrer">Code</a></p>
+              <p class="metadata">International Conference on Machine Learning (ICML) <span aria-hidden="true">·</span> 2026 <span aria-hidden="true">·</span> <span class="presentation-badge">Spotlight</span> <span aria-hidden="true">·</span> <a href="https://arxiv.org/abs/2605.30997" target="_blank" rel="noopener noreferrer">arXiv</a> <span aria-hidden="true">·</span> <a href="https://proceedings.mlr.press/v306/wegel26a.html" target="_blank" rel="noopener noreferrer">Proceedings</a> <span aria-hidden="true">·</span> <button type="button" class="copy-bibtex" data-citation="bibtex-2605-30997" aria-controls="bibtex-2605-30997" aria-expanded="false" aria-label="Copy and show BibTeX citation">BibTeX</button> <span aria-hidden="true">·</span> <a href="https://github.com/FedericoDiGennaro/Hedging-on-the-Frontier" target="_blank" rel="noopener noreferrer">Code</a></p>
               <div class="paper-abstract" id="abstract-2605-30997" role="region" aria-labelledby="title-2605-30997" hidden>
                 <p>When a learner faces a new task with few samples, it must leverage any available side information. In practice, this often comes in the form of model evaluations on related tasks in public benchmarks. A key question then is how to model task relatedness such that it is both realistic and the benchmark evaluations lead to provable gains. Empirically, we observe that weak monotonicity is often approximately satisfied: if a model dominates another on many benchmarks, it also tends to outperform on the new task. We explore the statistical complexity of learning under (approximate) weak monotonicity, leveraging it within two learning paradigms: transfer learning and model selection aggregation. We show that not only can we prune the model class based on monotonicity, but we can also further adapt to the geometry of the available trade-offs by hedging on the frontier.</p>
               </div>
@@ -192,7 +197,12 @@
   title = {Hedging on the Frontier: Learning New Tasks with Few Samples},
   author = {Wegel, Tobias and Di Gennaro, Federico and So, Geelon and Yang, Fanny},
   booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
-  year = {2026}
+  year = {2026},
+  series = {Proceedings of Machine Learning Research},
+  volume = {306},
+  pages = {133403--133467},
+  publisher = {PMLR},
+  url = {https://proceedings.mlr.press/v306/wegel26a.html}
 }</textarea>
             </article>
           </li>
